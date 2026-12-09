@@ -18,7 +18,7 @@
     <PackageVersion Include="OpenTelemetry.Instrumentation.Runtime" Version="1.21.0" />
     <PackageVersion Include="Scalar.AspNetCore" Version="3.4.1" />
     <PackageVersion Include="System.IdentityModel.Tokens.Jwt" Version="8.25.0" />
-    <PackageVersion Include="TUnit" Version="1.90.2" />
+    <PackageVersion Include="TUnit" Version="1.90.6" />
   </ItemGroup>
 
   <ItemGroup>
